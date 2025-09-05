@@ -1,23 +1,17 @@
 
 import './App.css'
+import MovieCard from './components/MovieCard'
 
 function App() {
   
 
   return (
     <>
-      <Text display="Hello"/>
-      <Text display="Whats up"/>
-   
+      <MovieCard movie={{title:"Tim's Film",release_date:"2024"}}/>
+      <MovieCard movie={{title:"Joe's Film",release_date:"2024"}}/>
     </>
   )
 }
 
-function Text({display}) {
-  return(
-    <p>{display}</p>
-  )
-  
-}
 
 export default App
