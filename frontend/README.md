@@ -1,12 +1,56 @@
-# React + Vite
+# 🎬 React Movie App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and stylish movie browsing experience built with React and Vite. This version uses a small local movie list and lets users search for movies from the home page.
 
-Currently, two official plugins are available:
+## ✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Responsive movie cards
+- Search bar for filtering movies
+- Home and favourites pages
+- Clean navigation with React Router
+- Modern Vite development setup
 
-## Expanding the ESLint configuration
+## 🚀 Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Prerequisites
+
+- Node.js 18+ recommended
+- npm or yarn
+
+### Install dependencies
+
+```bash
+npm install
+```
+
+### Run locally
+
+```bash
+npm run dev
+```
+
+Then open the local URL shown in the terminal, usually http://localhost:5173.
+
+### Build for production
+
+```bash
+npm run build
+```
+
+## 📁 Project Structure
+
+- src/pages/Home.jsx - Home page with movie search
+- src/pages/Favourites.jsx - Favourites page
+- src/components/MovieCard.jsx - Reusable movie card UI
+- src/css - Styling for the app
+
+## 🛠️ Tech Stack
+
+- React
+- React Router DOM
+- Vite
+- CSS
+
+## 💡 Notes
+
+This is the lightweight version of the project with sample movie data. For the version with live TMDB API integration, use the frontend_API folder.
